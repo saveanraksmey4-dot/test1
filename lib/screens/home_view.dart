@@ -103,7 +103,7 @@ class HomeView extends StatelessWidget {
                               Container(
                                 decoration: BoxDecoration(
                                   color: kgray,
-                                  borderRadius: BorderRadius.circular(20)
+                                  borderRadius: BorderRadius.circular(20),
                                 ),
                                 child: IconButton(
                                   onPressed: () {},
@@ -118,8 +118,8 @@ class HomeView extends StatelessWidget {
                             children: [
                               Container(
                                 decoration: BoxDecoration(
-                                    color: kgray,
-                                    borderRadius: BorderRadius.circular(20)
+                                  color: kgray,
+                                  borderRadius: BorderRadius.circular(20),
                                 ),
                                 child: IconButton(
                                   onPressed: () {},
@@ -134,8 +134,8 @@ class HomeView extends StatelessWidget {
                             children: [
                               Container(
                                 decoration: BoxDecoration(
-                                    color: kgray,
-                                    borderRadius: BorderRadius.circular(20)
+                                  color: kgray,
+                                  borderRadius: BorderRadius.circular(20),
                                 ),
                                 child: IconButton(
                                   onPressed: () {},
@@ -150,8 +150,8 @@ class HomeView extends StatelessWidget {
                             children: [
                               Container(
                                 decoration: BoxDecoration(
-                                    color: kgray,
-                                    borderRadius: BorderRadius.circular(20)
+                                  color: kgray,
+                                  borderRadius: BorderRadius.circular(20),
                                 ),
                                 child: IconButton(
                                   onPressed: () {},
@@ -166,8 +166,8 @@ class HomeView extends StatelessWidget {
                             children: [
                               Container(
                                 decoration: BoxDecoration(
-                                    color: kgray,
-                                    borderRadius: BorderRadius.circular(20)
+                                  color: kgray,
+                                  borderRadius: BorderRadius.circular(20),
                                 ),
                                 child: IconButton(
                                   onPressed: () {},
@@ -180,19 +180,147 @@ class HomeView extends StatelessWidget {
                           ),
                         ],
                       ),
-                      SizedBox(
-                        height: 30,
-                      ),
+                      SizedBox(height: 30),
                       Text(
                         "100 Cashback",
                         style: TextStyle(
                           fontWeight: FontWeight.bold,
-                          fontSize: 25 ,
+                          fontSize: 25,
                         ),
                       ),
-                      SizedBox(
-                        height: 30,
+                      SizedBox(height: 30),
+                      Stack(
+                        clipBehavior: Clip.none,
+                        children: [
+                          Positioned(
+                            child: Container(
+                              padding: EdgeInsets.only(
+                                top: 30,
+                                bottom: 30,
+                                right: 20,
+                                left: 20,
+                              ),
+                              width: MediaQuery.of(context).size.width,
+                              height: 200,
+                              decoration: BoxDecoration(
+                                color: kpink1,
+                                borderRadius: BorderRadius.circular(20),
+                              ),
+                              child: Row(
+                                children: [
+                                  Column(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
+                                    mainAxisAlignment:
+                                        MainAxisAlignment.spaceBetween,
+                                    children: [
+                                      RichText(
+                                        text: TextSpan(
+                                          style: TextStyle(
+                                            color: Colors.black,
+                                            fontSize: 20,
+                                            fontWeight: FontWeight.bold,
+                                          ),
+                                          text: "Shop With",
+                                          children: [
+                                            TextSpan(
+                                              text: " 100%\n",
+                                              style: TextStyle(
+                                                color: Colors.pinkAccent,
+                                              ),
+                                            ),
+                                            TextSpan(text: "cashback"),
+                                          ],
+                                        ),
+                                      ),
+                                      Text(
+                                        "On Shoppe",
+                                        style: TextStyle(fontSize: 18),
+                                      ),
+                                      Row(
+                                        children: [
+                                          TextButton(
+                                            onPressed: () {},
+                                            style: ButtonStyle(
+                                              backgroundColor:
+                                                  WidgetStatePropertyAll(
+                                                    Colors.pinkAccent,
+                                                  ),
+                                              foregroundColor:
+                                                  WidgetStatePropertyAll(
+                                                    Colors.white,
+                                                  ),
+                                              padding: WidgetStatePropertyAll(
+                                                EdgeInsets.symmetric(
+                                                  horizontal: 20,
+                                                  vertical: 10,
+                                                ),
+                                              ),
+                                            ),
+                                            child: Row(
+                                              children: [
+                                                Text(
+                                                  "I want",
+                                                  style: TextStyle(
+                                                    fontSize: 17,
+                                                  ),
+                                                ),
+                                                Icon(Icons.arrow_forward),
+                                              ],
+                                            ),
+                                          ),
+                                          SizedBox(width: 10),
+                                          Text(
+                                            "best Offer!",
+                                            style: TextStyle(
+                                              fontSize: 16,
+                                              fontWeight: FontWeight.bold,
+                                            ),
+                                          ),
+                                        ],
+                                      ),
+                                    ],
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ),
+                          Positioned(
+                            top: -60,
+                            right: 0,
+                            child: Image.asset(
+                              "assets/images/image1.png",
+                              width: 170,
+                              fit: BoxFit.cover,
+                            ),
+                          ),
+                        ],
                       ),
+                      SizedBox(height: 20),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: [
+                          Text(
+                            "Most Popular offer",
+                            style: TextStyle(
+                              fontWeight: FontWeight.bold,
+                              fontSize: 20,
+                            ),
+                          ),
+                          TextButton(
+                            onPressed: () {},
+                            child: Text("See All"),
+                            style: ButtonStyle(
+                              foregroundColor: WidgetStatePropertyAll(
+                                Colors.black,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                      SizedBox(
+                        height: 20,
+                      )
                     ],
                   ),
                 ),
